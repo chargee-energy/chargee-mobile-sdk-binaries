@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Chargee",
-            url: "https://github.com/chargee-energy/chargee-mobile-sdk-ios/releases/download/v0.0.27/Chargee.xcframework.zip",
-            checksum: "2cb03875e9d3e91f8190885ad08a5225b80ac328219e23948d5e791f0bc53df6"
+            url: "https://github.com/chargee-energy/chargee-mobile-sdk-ios/releases/download/v0.0.28/Chargee.xcframework.zip",
+            checksum: "e9d6a4737414be0906bcded175ec2b942aba2fb43e13c2946accdac018ed9c48"
         ),
         .target(
             name: "ChargeeSDK",
